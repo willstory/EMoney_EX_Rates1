@@ -5,7 +5,7 @@
   "base_currency": "KRW",
   "interval": "1d",
   "as_of": "2026-12-27",
-  "generated_at": "2026-12-28T01:17:39+09:00",
+  "generated_at": "2026-12-28T02:17:39+09:00",
   "window_days": 100,
   "currencies": {
     "USD": {
@@ -7011,7 +7011,7 @@
       "ticker": "USDKRW=X / USDTRY=X",
       "latest": {
         "date": "2026-12-27",
-        "krw_per_unit": 25.82416653
+        "krw_per_unit": 25.82771925
       },
       "previous": {
         "date": "2026-12-26",
@@ -7332,7 +7332,7 @@
         ],
         [
           "2026-12-27",
-          25.82416653
+          25.82771925
         ]
       ]
     },
