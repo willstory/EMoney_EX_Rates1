@@ -5,7 +5,7 @@
   "base_currency": "KRW",
   "interval": "1d",
   "as_of": "2026-12-28",
-  "generated_at": "2026-12-29T02:17:54+09:00",
+  "generated_at": "2026-12-29T02:46:58+09:00",
   "window_days": 100,
   "currencies": {
     "USD": {
@@ -6375,7 +6375,7 @@
       "ticker": "USDKRW=X / USDMXN=X",
       "latest": {
         "date": "2026-12-28",
-        "krw_per_unit": 67.21411059
+        "krw_per_unit": 67.19952544
       },
       "previous": {
         "date": "2026-12-27",
@@ -6700,7 +6700,7 @@
         ],
         [
           "2026-12-28",
-          67.21411059
+          67.19952544
         ]
       ]
     },
@@ -7067,7 +7067,7 @@
       "ticker": "USDKRW=X / USDTRY=X",
       "latest": {
         "date": "2026-12-28",
-        "krw_per_unit": 25.90590954
+        "krw_per_unit": 25.90798019
       },
       "previous": {
         "date": "2026-12-27",
@@ -7392,7 +7392,7 @@
         ],
         [
           "2026-12-28",
-          25.90590954
+          25.90798019
         ]
       ]
     },
